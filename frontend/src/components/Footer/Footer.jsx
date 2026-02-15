@@ -30,7 +30,7 @@ const Footer = () => {
         {/* Footer Text */}
         <div className="text-center text-gray-500 text-xs tracking-wider">
           <p>
-            © 2024 Harsh Adhikari. Built with <span className="text-secondary">passion</span> and{' '}
+            © 2025 Harsh Adhikari. Built with <span className="text-secondary">passion</span> and{' '}
             <span className="text-secondary">code</span>.
           </p>
         </div>

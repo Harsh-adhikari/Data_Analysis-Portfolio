@@ -6,8 +6,9 @@ export const experienceData = [
     company: 'SRKWebApp Innovations LLP',
     duration: '2 Months',
     period: 'May 2025 – June 2025',
-    description: 'During my internship, I worked on real client projects involving WordPress development, UI/UX design, and frontend development. I contributed to building responsive web pages using HTML, CSS, JavaScript, and React, customized WordPress themes, and created interactive UI components for client websites.',
-    techStack: ['React', 'Html', 'Css', 'JavaScript', 'WordPress'],
+    description:
+      "During my internship, I worked on client projects involving data handling, SQL database management, and basic dashboard reporting. I also supported WordPress and frontend tasks when required. I collaborated with the team to meet client requirements and completed work accurately within deadlines.",
+    techStack: ['HTML', 'CSS','JavaScript', 'React', 'SQL', 'Excel', 'WordPress'],
     image: '/images/wedding-web.png',
     link: '#',
   },
@@ -18,8 +19,9 @@ export const experienceData = [
     company: 'Frontend Developer',
     duration: '1 Developers',
     period: 'Successfully Deployed',
-    description: 'I developed a professional contact page using React.js and Tailwind CSS. The page includes an interactive contact form, a modern and minimal UI, and a fully responsive layout. It is designed to be easily integration-ready for client websites, with smooth animations and a simple dashboard-style appearance.',
-    techStack: ['Html', 'Tailwind', 'JavaScript', 'React.js'],
+    description:
+      "I developed a professional contact page using React.js and Tailwind CSS, including an interactive contact form and a fully responsive layout. Along with the UI development, I worked on handling user-submitted data, maintaining structured records in Excel, and supporting database storage through SQL for organized information management. This project demonstrates my ability to combine client-side development with MIS reporting, data handling, and operational support.",
+    techStack: ['HTML', 'Tailwind', 'JavaScript', 'React', 'SQL', 'Excel'],
     image: '/images/contact-page.png',
     link: '#',
   },

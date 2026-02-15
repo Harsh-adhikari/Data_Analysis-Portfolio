@@ -8,11 +8,11 @@ const Home = () => {
   const [charIndex, setCharIndex] = useState(0);
 
   const phrases = [
-    "Passionate about creating clean, responsive websites.",
-    "Building modern web solutions.",
-    "Focused on continuous learning.",
-    "Turning ideas into reality.",
-  ];
+  "Final-year BCA student specializing in Data & Reporting.",
+  "Skilled in Advanced Excel, SQL, and Power BI dashboards.",
+  "Passionate about MIS reporting and operational support.",
+  "Turning data into insights for better business decisions.",
+];
 
   // Clock Effect
   useEffect(() => {
@@ -72,7 +72,7 @@ const Home = () => {
           Harsh Adhikari
         </h1>
         <div className="text-xl md:text-2xl mb-8 opacity-90 animate-fadeInUp delay-300">
-          Web Developer
+         MIS Executive | Operation Executive
         </div>
         <div className="text-lg md:text-xl text-[#fff538] min-h-[30px] inline-block border-r-2 border-white pr-1 animate-fadeInUp delay-500">
           {text}

@@ -34,7 +34,7 @@ const ProjectCard = ({ project }) => {
           rel="noopener noreferrer"
           className="inline-block px-8 py-3 border-2 border-white text-white no-underline uppercase tracking-wider text-sm transition-all duration-300 bg-transparent hover:bg-white hover:text-black"
         >
-          View Demo
+          View
         </a>
       </div>
     </div>

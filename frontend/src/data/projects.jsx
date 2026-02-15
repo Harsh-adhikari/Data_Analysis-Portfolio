@@ -1,38 +1,34 @@
 export const projectsData = [
   {
     id: 1,
-    title: 'ORBITTO',
-    subtitle: 'RANDOM CHAT APP',
-    description: 'Orbitto is a MERN + Socket.io real-time chat application inspired by Omegle and Discord. It supports live messaging, image sharing, user presence status, editable profiles, and switchable UI themes. With smooth socket-based communication and a modern interface, Orbitto highlights my ability to build interactive and scalable real-time applications.',
-    image: '/images/orbitto.png',
-    demoLink: 'https://orbittoxx.onrender.com/login',
+    title: "SALES DASHBOARD",
+    subtitle: "POWER BI REPORTING PROJECT",
+    description:
+      "Developed an interactive Sales Performance Dashboard in Power BI to track total sales, profit, cost, and transaction trends. Implemented KPI cards, category-wise quantity analysis, brand-wise sales distribution, and state-wise mapping. This project highlights my ability to create professional MIS reports for management decision-making.",
+    image: "/images/SalesDashboard.png",
+    demoLink: "https://drive.google.com/file/d/1XJj79h3p0AJRvUx6sTLS-NO3BwyGnw4E/view?usp=sharing",
     reverse: false,
   },
+
   {
     id: 2,
-    title: 'CODENIX',
-    subtitle: 'COURSE SELLING APP',
-    description: 'CodeNix is a MERN Stack course-selling platform where users can browse courses, buy them securely via Stripe, and track their purchases through a personal dashboard. It includes full user authentication along with an admin panel to create, update, and manage course content. Built with React, Node.js, Express, and MongoDB, CodeNix also uses Cloudinary for media, JWT for security, and Zod for validation. This project helped me understand real-world full-stack development, payment integration, and admin-level management',
-    image: '/images/Code-Nix.png',
-    demoLink: 'https://codenix.netlify.app/',
+    title: "ROAD ACCIDENT ANALYSIS",
+    subtitle: "EXCEL DASHBOARD PROJECT",
+    description:
+      "Created a Road Accident Analysis Dashboard in MS Excel using Pivot Tables, Pivot Charts, and slicers. The dashboard provides insights into accident severity, vehicle types, road surface conditions, and area-wise casualties. This project demonstrates my skills in Excel-based MIS reporting and visualization.",
+    image: "/images/road_accident.png",
+    demoLink: "https://drive.google.com/file/d/1WDgfge8Km63nwIF0DY4M4__h4zM_EkWU/view?usp=sharing",
     reverse: true,
   },
+
   {
     id: 3,
-    title: 'CRAVECRAFT',
-    subtitle: 'FOOD COMMUNITY',
-    description: 'CraveCraft is a community-driven food sharing platform where users can upload their recipes, explore dishes from others, and interact with a growing food-loving community. It includes secure Login and Signup functionality, allowing users to save favorites, share posts, and manage their contributions. With a clean and responsive UI, CraveCraft makes discovering and sharing recipes simple and enjoyable.',
-    image: '/images/Crave-Craft.png',
-    demoLink: 'https://crave-craft-v0.vercel.app/',
+    title: "ACCIDENT DATA REPORTING",
+    subtitle: "DATA CLEANING & VALIDATION PROJECT",
+    description:
+      "Performed accident dataset cleaning, validation, and structured reporting using Power Query and Excel. Processed raw data by removing null values, correcting formats, and preparing monthly trend reports. Built a detailed reporting system to support accurate MIS documentation and operational analysis.",
+    image: "/images/roadaccident1.png",
+    demoLink: "https://drive.google.com/file/d/1uaQP4HGwMEgKwtPVGBTQMdjb8DVtKJg5/view?usp=sharing",
     reverse: false,
-  },
-  {
-    id: 4,
-    title: 'ROLL DICE',
-    subtitle: 'LUCK GAME',
-    description: 'Roll Dice is a fun React + Vite game that blends luck with simple logic. Players pick a number, roll the dice, and earn or lose points based on their choice. This project helped me master React state handling, conditional logic, and building reusable components. Built with React, Vite, useState, and Styled-Components, the game features a number selector, dice roller, rules section, and a live scoreboard.',
-    image: '/images/Roll-dice.png',
-    demoLink: 'https://role-dice-game-react.vercel.app/',
-    reverse: true,
   },
 ];

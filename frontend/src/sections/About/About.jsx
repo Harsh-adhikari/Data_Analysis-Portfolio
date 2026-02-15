@@ -35,20 +35,16 @@ const About = () => {
           </h2>
 
           <p className="text-base md:text-lg leading-relaxed text-white mb-5">
-            Hi, my name is Harsh, a BCA student. I am passionate about creating
-            clean, responsive, user-friendly websites. Focused on modern web
-            solutions and continuous learning.
+           Hi, my name is Harsh Adhikari, and I am a final-year BCA student specializing in Artificial Intelligence and Data Science. I am passionate about working with data, preparing MIS reports, and supporting business decision-making through accurate analysis.
           </p>
 
           <p className="text-base md:text-lg leading-relaxed text-white mb-5">
-            I believe in the power of technology to transform ideas into
-            reality. With expertise in full-stack development, I bring creative
-            solutions to complex problems.
+            I have skills in Excel, SQL, and data visualization, and I enjoy transforming raw data into meaningful insights. I am eager to start my career as an MIS Executive where I can contribute to reporting, documentation, and operational support.
           </p>
 
           
           <a
-            href="/Harsh-Adhikari-(2025-Resume).pdf"
+            href="/Harsh_Adhikari_MIS_Executive_Resume.pdf"
             download="Harsh_Adhikari_Resume.pdf"
             className="inline-flex items-center gap-2 mt-8 px-7 md:px-9 py-3 md:py-4 border-2 border-white text-white no-underline uppercase tracking-[2px] text-xs md:text-sm font-semibold transition-all duration-300 bg-transparent relative overflow-hidden group hover:border-[#4a9eff] hover:-translate-y-1 hover:shadow-[0_10px_30px_rgba(74,158,255,0.3)]"
           >

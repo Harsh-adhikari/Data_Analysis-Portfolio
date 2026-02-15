@@ -278,11 +278,12 @@ const Contact = () => {
               className="w-full bg-transparent border-b-2 border-gray-600 focus:border-blue-600 outline-none py-2"
             >
               <option value="" className="bg-[#0a0a0a]">Select a project type</option>
-              <option value="web-development" className="bg-[#0a0a0a]">Web Development</option>
               <option value="frontend" className="bg-[#0a0a0a]">Frontend Development</option>
               <option value="backend" className="bg-[#0a0a0a]">Backend Development</option>
               <option value="fullstack" className="bg-[#0a0a0a]">Full Stack Development</option>
-              <option value="consulting" className="bg-[#0a0a0a]">Consulting</option>
+              <option value="mis-reporting" className="bg-[#0a0a0a]">MIS Reporting</option>
+              <option value="operations-management" className="bg-[#0a0a0a]">Operations Management</option>
+              <option value="data-analysis" className="bg-[#0a0a0a]">Data Analysis & Reporting</option>
               <option value="other" className="bg-[#0a0a0a]">Other</option>
             </select>
           </div>
